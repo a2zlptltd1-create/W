@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Level — Ecommerce Inventory Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">▤</span>
+      <span class="logo-text">Stock Level</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#posts">Posts</a>
+      <a href="#topics">Topics</a>
+      <a href="#subscribe">Subscribe</a>
+      <a href="#footer">About</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Inventory management for ecommerce</p>
+        <h1>Out of stock costs<br>more than it looks<br>like on paper.</h1>
+        <p class="hero-sub">Every stockout is a lost sale and a dent in your ad account's trust. Every overstock is cash sitting on a shelf. We break down reorder points, safety stock, and demand forecasting with real numbers.</p>
+        <div class="hero-actions">
+          <a href="#posts" class="btn btn-primary">Read the posts</a>
+          <a href="#subscribe" class="btn btn-ghost">Get the reorder calculator</a>
+        </div>
+      </div>
+
+      <div class="bins-card">
+        <p class="bins-caption">Illustrative stock levels</p>
+        <div class="bins-row">
+
+          <div class="bin">
+            <div class="bin-gauge">
+              <div class="bin-fill fill-red" style="height: 14%"></div>
+            </div>
+            <span class="bin-pct">14%</span>
+            <span class="bin-label">SKU-2201<br><em class="status status-red">Reorder now</em></span>
+          </div>
+
+          <div class="bin">
+            <div class="bin-gauge">
+              <div class="bin-fill fill-amber" style="height: 38%"></div>
+            </div>
+            <span class="bin-pct">38%</span>
+            <span class="bin-label">SKU-1187<br><em class="status status-amber">Reorder soon</em></span>
+          </div>
+
+          <div class="bin">
+            <div class="bin-gauge">
+              <div class="bin-fill fill-green" style="height: 72%"></div>
+            </div>
+            <span class="bin-pct">72%</span>
+            <span class="bin-label">SKU-0934<br><em class="status status-green">Healthy</em></span>
+          </div>
+
+          <div class="bin">
+            <div class="bin-gauge">
+              <div class="bin-fill fill-blue" style="height: 96%"></div>
+            </div>
+            <span class="bin-pct">96%</span>
+            <span class="bin-label">SKU-3350<br><em class="status status-blue">Overstocked</em></span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="filter-bar" id="topics">
+    <div class="wrap">
+      <p class="filter-label">Filter by topic</p>
+      <div class="filters" id="filters">
+        <button class="filter-chip is-active" data-filter="all">All Posts</button>
+        <button class="filter-chip" data-filter="reorder">Reorder</button>
+        <button class="filter-chip" data-filter="forecasting">Forecasting</button>
+        <button class="filter-chip" data-filter="warehousing">Warehousing</button>
+        <button class="filter-chip" data-filter="dead-stock">Dead Stock</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="posts" id="posts">
+    <div class="wrap">
+      <div class="posts-grid" id="postsGrid">
+
+        <article class="post-card" data-category="reorder">
+          <div class="post-tag tag-reorder">Reorder</div>
+          <h3>The Reorder Point Formula, Explained With Real Numbers</h3>
+          <p>Average daily sales times lead time, plus safety stock — the formula is simple. Getting the inputs right is where most stores go wrong.</p>
+          <div class="post-meta"><span>7 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="reorder">
+          <div class="post-tag tag-reorder">Reorder</div>
+          <h3>Safety Stock vs. Reorder Point: What's the Difference</h3>
+          <p>These two numbers get used interchangeably and shouldn't be. One is a buffer, the other is a trigger. Here's how they work together.</p>
+          <div class="post-meta"><span>5 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="warehousing">
+          <div class="post-tag tag-warehousing">Warehousing</div>
+          <h3>FIFO vs. LIFO for Ecommerce: Does It Actually Matter</h3>
+          <p>For most physical products, one method protects your margin and the other quietly erodes it. A plain breakdown of when each applies.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="dead-stock">
+          <div class="post-tag tag-dead">Dead Stock</div>
+          <h3>Dead Stock: When to Cut Your Losses</h3>
+          <p>Storage fees compound quietly every month a slow SKU sits on the shelf. A framework for deciding when to liquidate versus hold.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="warehousing">
+          <div class="post-tag tag-warehousing">Warehousing</div>
+          <h3>Multi-Warehouse Sync Without Overselling</h3>
+          <p>Two warehouses, one product page, and a sale that clears inventory neither location actually has. Here's how sync delays cause this.</p>
+          <div class="post-meta"><span>8 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="forecasting">
+          <div class="post-tag tag-forecasting">Forecasting</div>
+          <h3>Demand Forecasting for Seasonal SKUs</h3>
+          <p>Last year's November isn't a great predictor on its own. Here's how to layer trend, seasonality, and promo lift into one forecast.</p>
+          <div class="post-meta"><span>9 min read</span></div>
+        </article>
+
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No posts filed under that topic yet — check back soon.</p>
+    </div>
+  </section>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap subscribe-form">
+      <div class="form-head">
+        <span class="form-title">The Reorder Calculator</span>
+        <span class="form-sub">A simple spreadsheet for calculating your own reorder points, sent when you subscribe.</span>
+      </div>
+      <form id="newsletterForm" novalidate>
+        <label for="emailInput">Your email</label>
+        <div class="form-row">
+          <input type="email" id="emailInput" name="email" placeholder="you@yourbrand.com" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-inner">
+    <div class="logo footer-logo">
+      <span class="logo-mark">▤</span>
+      <span class="logo-text">Stock Level</span>
+    </div>
+    <p class="footer-note">Written for stores balancing stockouts against storage fees, not warehouses with infinite space.</p>
+    <p class="footer-copy">© 2026 Stock Level. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
